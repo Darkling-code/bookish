@@ -245,122 +245,27 @@ body.rbbg{background:#1d3a2f url("data:image/svg+xml;utf8,%3Csvg%20xmlns=%22http
 .filebtn{border:1px solid var(--line);background:var(--cream);color:var(--bur);border-radius:11px;padding:10px 14px;font-size:12px;font-weight:600}
 .gphoto{display:block;width:100%;max-height:260px;object-fit:cover;border-radius:12px;border:3px solid #fffbea;box-shadow:0 6px 16px #0006;margin-bottom:10px}
 .gquote{background:#fffbea;color:#3b2a2a;border-radius:12px;padding:14px 16px;font:italic 500 16px/1.45 Lora,Georgia,serif;text-align:center;box-shadow:0 6px 16px #0005}
-
-/* ---- Bookish minimal redesign ---- */
-:root{--bg:#101a15;--side:#0d1712;--cream:#eee4d1;--beige:#d9c9ae;--line:#4b5146;--ink:#e9dfcd;--muted:#a69d8c;--bur:#9b4352;--bur2:#74303e;--soft:#b6b7a7}
-body{background:radial-gradient(ellipse at 72% 0%,#26372b 0%,#111b15 48%,#0d1511 100%);color:var(--cream)}
-.app{grid-template-columns:220px minmax(0,1fr)}
-aside{position:sticky;top:0;height:100vh;background:rgba(10,20,14,.86);backdrop-filter:blur(18px);padding:30px 17px 22px;gap:27px;border-right:1px solid #cfc2a51f}
-.brand{padding:0 8px;gap:12px}.mark{background:transparent;border-radius:0;width:39px;height:39px}.brandname{font-size:26px;color:var(--beige)}.subbrand{font-size:9px;letter-spacing:1.1px;color:#9eaa98}
-.side-profile{display:flex;align-items:center;gap:10px;padding:12px 8px;border-top:1px solid #ffffff16;border-bottom:1px solid #ffffff16}
-.side-profile>div{min-width:0;flex:1}.side-profile strong{display:block;font:600 13px Lora,serif;color:var(--cream);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.side-profile span{display:block;font-size:10px;color:var(--soft);margin-top:3px}
-.side-avatar{width:38px;height:38px;flex:0 0 38px;border:1px solid #bfae8b;background:#29372c;color:var(--beige)}
-.side-settings{width:32px;height:32px;flex:0 0 32px;border-radius:10px}
-.navlabel{padding:0 11px;color:#899786;font-size:9px;letter-spacing:1.8px}
-nav{gap:5px}.nav{display:flex;align-items:center;gap:12px;padding:12px 12px;border-radius:11px;color:#c5c5b8;font-size:12px;font-weight:500;transition:.18s}.nav:hover{background:#ffffff0b;color:var(--cream)}.nav.active{background:#e4d7c0;color:#1c281f;box-shadow:0 5px 16px #0002}.navicon{width:20px;text-align:center;font-size:18px;line-height:1}
-.streak-rail{margin-top:auto;display:flex;align-items:center;gap:10px;width:100%;padding:11px 12px;border:1px solid #c7ad7130;border-radius:13px;background:#c7ad710d;color:var(--cream);text-align:left}.rail-flame{font-size:23px}.streak-rail strong{display:block;font:600 12px Lora,serif}.streak-rail small{display:block;color:var(--soft);font-size:9px;margin-top:2px}.rail-arrow{margin-left:auto;color:var(--beige)}
-.side-note{margin-top:0;background:transparent;border-top:1px solid #ffffff14;border-radius:0;padding:14px 8px 0;color:var(--beige)}.side-note strong{font:500 13px Lora,serif}.side-note p{display:none}
-main{max-width:1440px;padding:28px clamp(20px,4vw,62px) 60px}
-.topbar{margin-bottom:26px}.topbar .eyebrow{font-size:10px;letter-spacing:1.5px;color:#c1b59f}.iconbtn{border-color:#ffffff24;color:var(--beige)}
-.welcome{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;margin:4px 0 28px}.welcome h1{font-size:clamp(30px,3.4vw,43px);font-weight:500;letter-spacing:-1px;color:var(--beige);margin:9px 0 7px}.welcome .subtitle{font:italic 16px Lora,serif;color:#bcb7a8}.welcome .eyebrow{color:#a4ad9b}
-.primary{background:#793342;border-color:#a85b68;color:#f4ead8;border-radius:10px;padding:11px 16px;font-size:11px}.primary:hover{background:#914251}
-.year-card,.streak,.card,.stat{background:linear-gradient(145deg,#202b23,#18231c);color:var(--cream);border:1px solid #c9b99435;border-radius:23px;box-shadow:0 16px 38px #0002}
-.year-card{padding:20px 22px 15px;margin-bottom:28px;overflow:hidden}.year-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:17px}.year-head h2{font:500 27px Lora,serif;color:var(--beige);margin:4px 0 0}.year-controls{display:flex;gap:8px}.year-arrow{width:34px;height:34px;border:1px solid #c9b99435;background:#ffffff05;color:var(--beige);border-radius:50%;font:26px/1 Georgia;cursor:pointer}.year-arrow:hover{background:#ffffff12}
-.year-scroll{display:flex;gap:18px;overflow-x:auto;overflow-y:hidden;padding:0 0 10px;scroll-snap-type:x proximity;scrollbar-width:thin;scrollbar-color:#b9a98c55 #ffffff0c}.year-month{flex:0 0 118px;scroll-snap-align:start}.month-name{font:500 13px Lora,serif;color:#d7cbb6;margin:0 0 10px 2px}.month-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:4px}.day-cell{width:12px;height:12px;border-radius:4px;background:#303b34;position:relative}.day-cell.empty{visibility:hidden}.day-cell.lv1{background:#456b4d}.day-cell.lv2{background:#5e8b62}.day-cell.lv3{background:#82a976}.day-cell.lv4{background:#b0c98c}.day-cell.today{outline:1px solid #e5d4b4;outline-offset:2px}.year-legend{display:flex;align-items:center;justify-content:flex-end;gap:5px;color:#a9aa9d;font-size:9px;margin-top:8px}.year-legend i{width:9px;height:9px;border-radius:3px;background:#303b34}.year-legend .lv1{background:#456b4d}.year-legend .lv2{background:#5e8b62}.year-legend .lv3{background:#82a976}.year-legend .lv4{background:#b0c98c}
-.sectionhead{margin:30px 0 14px}.sectionhead h2{font:500 22px Lora,serif;color:var(--beige)}.link{color:#c17a83;font-size:10px;letter-spacing:.5px}
-.cards{gap:13px}.card{padding:17px 18px;box-shadow:none}.card:hover{transform:translateY(-2px);border-color:#c9b99470}.card h3{color:var(--beige)}.card .meta,.card .progressrow{color:#b8b6a8}.card .smallbtn{background:#793342;color:#f3e8d7;border-radius:8px}
-.activity-links{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:24px}.activity-link{position:relative;display:grid;grid-template-columns:36px 1fr;grid-template-rows:auto auto;align-items:center;column-gap:10px;text-align:left;padding:15px 16px;border:1px solid #c9b9942b;border-radius:15px;background:#ffffff05;color:var(--cream)}.activity-link:hover{background:#ffffff0b;border-color:#c9b99455}.activity-link>span{grid-row:1/3;font-size:23px;color:var(--beige)}.activity-link b{font:500 14px Lora,serif;color:var(--beige)}.activity-link small{font-size:10px;color:#a7aa9e;margin-top:4px}.activity-link i{position:absolute;right:13px;top:13px;color:#bd7b83;font-style:normal}
-.streak-mini-host{margin-top:14px}.streak-mini-host .streak{display:none}
-.stats{gap:12px}.stat{box-shadow:none}.stat-label,.stat-note{color:#b7b5a8}.stat-value{color:#d0a0a0}
-.page .hero h1{color:var(--beige)}.page .hero .subtitle{color:var(--soft)}
-
-.streak-pill{display:inline-flex;align-items:center;gap:10px;padding:9px 13px;border:1px solid #c9b99430;border-radius:13px;background:#ffffff05;color:var(--cream);text-align:left}.streak-pill-fire{font-size:19px}.streak-pill b{display:block;font:500 12px Lora,serif;color:var(--beige)}.streak-pill small{display:block;font-size:9px;color:#a7aa9e;margin-top:2px}.streak-pill-arrow{color:#bd7b83;margin-left:8px}
-@media(max-width:680px){.streak-pill{padding:8px 11px}}
-/* Existing challenge cards and modals inherit the new forest palette */
-.empty{background:#ffffff06;border:1px dashed #c9b99440;color:#c9c3b4;border-radius:16px}
-@media(max-width:900px){.app{grid-template-columns:185px minmax(0,1fr)}aside{padding:22px 12px}.year-month{flex-basis:108px}.day-cell{width:11px;height:11px}.activity-links{grid-template-columns:1fr}}
-@media(max-width:680px){.app{display:block}aside{position:relative;height:auto;padding:14px 14px 10px;gap:12px;border-right:0;border-bottom:1px solid #ffffff1a} .brand{padding:0 4px}.brandname{font-size:22px}.side-profile{padding:9px 4px}.side-profile .side-settings{margin-left:auto}aside>div:nth-of-type(3){overflow:hidden}nav{display:flex;overflow-x:auto;padding-bottom:3px;scrollbar-width:none}.nav{flex:0 0 auto;padding:9px 11px;font-size:11px}.navicon{font-size:15px}.navlabel{display:none}.streak-rail{position:absolute;right:14px;top:14px;width:auto;padding:7px 10px;border-radius:12px}.streak-rail small,.rail-arrow{display:none}.streak-rail strong{font-size:10px}.side-note{display:none}main{padding:20px 15px 40px}.topbar{margin-bottom:18px}.welcome{align-items:flex-start;flex-direction:column;margin-bottom:20px}.welcome h1{font-size:30px}.welcome .subtitle{font-size:14px}.welcome .primary{align-self:flex-start}.year-card{padding:17px 15px 12px;border-radius:18px}.year-head h2{font-size:24px}.year-month{flex-basis:103px}.month-grid{gap:3px}.day-cell{width:10px;height:10px;border-radius:3px}.year-scroll{gap:14px}.cards{grid-template-columns:1fr}.activity-links{grid-template-columns:1fr}.sectionhead h2{font-size:20px}}
-
-
-/* Calendar: compact horizontal month strip; prevent stretched month columns */
-.year-scroll{display:flex!important;align-items:flex-start!important;justify-content:flex-start!important;gap:16px!important;height:auto!important;min-height:0!important;max-height:190px;overflow-x:auto!important;overflow-y:hidden!important;white-space:normal}
-.year-month{display:block!important;position:relative!important;flex:0 0 104px!important;width:104px!important;min-width:104px!important;max-width:104px!important;height:max-content!important;min-height:0!important;align-self:flex-start!important}
-.month-name{display:block!important;height:auto!important;line-height:1.2!important;margin:0 0 9px 2px!important}
-.month-grid{display:grid!important;grid-template-columns:repeat(7,10px)!important;grid-auto-rows:10px!important;gap:3px!important;align-content:start!important;justify-content:start!important;height:max-content!important;min-height:0!important}
-.day-cell{display:block!important;width:10px!important;height:10px!important;min-width:10px!important;min-height:10px!important;max-width:10px!important;max-height:10px!important}
-.year-card{height:auto!important;min-height:0!important;padding-bottom:12px!important}
-.year-legend{margin-top:9px!important}
-.profile-menu{display:none;position:absolute;z-index:100;top:100%;left:12px;right:12px;padding:8px;background:#17251c;border:1px solid #c9b99455;border-radius:14px;box-shadow:0 14px 35px #0008}
-.profile-menu.open{display:grid;grid-template-columns:1fr 1fr;gap:4px}
-.profile-menu button{padding:10px 11px;text-align:left;border:0;border-radius:8px;background:transparent;color:var(--cream);font:12px Lora,serif}
-.profile-menu button:hover{background:#ffffff12}
-@media(max-width:680px){
- aside{position:relative}
- .side-profile{position:relative;z-index:101}
- .profile-menu{top:100%;left:10px;right:10px}
- aside>div:nth-of-type(3){display:none}
- .streak-rail{right:12px;top:13px}
- .year-scroll{max-height:155px!important;gap:14px!important;padding-bottom:7px!important}
- .year-month{flex-basis:96px!important;width:96px!important;min-width:96px!important;max-width:96px!important}
- .month-grid{grid-template-columns:repeat(7,9px)!important;grid-auto-rows:9px!important;gap:3px!important}
- .day-cell{width:9px!important;height:9px!important;min-width:9px!important;min-height:9px!important;max-width:9px!important;max-height:9px!important}
- .year-card{margin-bottom:22px!important}
-}
-
 </style>
 </head>
 <body>
 <div class="app">
 <aside>
- <div class="brand"><img class="mark" alt="Bookish" src="data:image/png;base64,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"><div><div class="brandname">Bookish</div><div class="subbrand">little goals, lovely days</div></div></div>
- <div class="side-profile">
-   <button class="avatar side-avatar" id="avatar" title="My profile" onclick="toggleProfileMenu()" aria-label="Open menu">?</button>
-   <div><strong id="sideProfileName">Your profile</strong><span>My reading space</span></div>
-   <button class="iconbtn side-settings" title="Settings" onclick="openSettings()">⚙</button>
- </div>
- <div class="profile-menu" id="profileMenu">
-  <button onclick="openProfile(myId);closeProfileMenu()">My Profile</button>
-  <button onclick="showPage('challenges');closeProfileMenu()">Challenges</button>
-  <button onclick="showPage('progress');closeProfileMenu()">Statistics</button>
-  <button onclick="showPage('streak');closeProfileMenu()">Reading Streak</button>
-  <button onclick="showPage('tree');closeProfileMenu()">Christmas Tree</button>
-  <button onclick="showPage('bingo');closeProfileMenu()">Seasonal Bingo</button>
-  <button onclick="showPage('archive');closeProfileMenu()">Archive</button>
-  <button onclick="openSettings();closeProfileMenu()">Settings</button>
- </div>
+ <div class="brand"><img class="mark" alt="Bookish" src="data:image/png;base64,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"><div><div class="brandname">Bookish</div><div class="subbrand">little goals, lovely days · v19</div></div></div>
  <div><div class="navlabel">Workspace</div><nav>
-  <button class="nav active" data-page="dashboard"><span class="navicon">⌂</span>Home</button>
-  <button class="nav" data-page="challenges"><span class="navicon">▤</span>Challenges</button>
-  <button class="nav" data-page="progress"><span class="navicon">◷</span>Statistics</button>
-  <button class="nav" data-page="tree"><span class="navicon">♧</span>Christmas Tree</button>
-  <button class="nav" data-page="bingo"><span class="navicon">▦</span>Seasonal Bingo</button>
-  <button class="nav" data-page="archive"><span class="navicon">▧</span>Archive</button>
-  <button class="nav" id="navAdvent" data-advent="1" hidden><span class="navicon">✦</span>Advent</button>
+  <button class="nav active" data-page="dashboard">⌂ &nbsp;Dashboard</button><button class="nav" data-page="challenges">▤ &nbsp;Challenges</button><button class="nav" data-page="progress">◷ &nbsp;Progress</button><button class="nav" data-page="streak">🔥 &nbsp;Streak</button><button class="nav" data-page="tree">🎄 &nbsp;Tree</button><button class="nav" data-page="bingo">🎯 &nbsp;Bingo</button><button class="nav" data-page="archive">▧ &nbsp;Archive</button><button class="nav" id="navAdvent" data-advent="1" hidden>🎄 &nbsp;Advent</button>
  </nav></div>
- <button class="streak-rail" type="button" onclick="showPage('streak')" title="Open reading streak">
-   <span class="rail-flame">🔥</span><span><strong id="railStreak">0 days</strong><small>Reading streak</small></span><span class="rail-arrow">↗</span>
- </button>
- <div class="side-note"><strong>A little more magic in every chapter.</strong></div>
+ <div class="side-note"><strong>Make every day count.</strong><p>Your challenges, your progress, your little victories.</p></div>
 </aside>
 <main>
- <div class="topbar"><div class="eyebrow" id="today"></div><div class="actions"><button class="iconbtn" style="width:auto;padding:0 14px;font-size:12px" onclick="logout()">Log out</button></div></div>
+ <div class="topbar"><div class="eyebrow" id="today"></div><div class="actions"><button class="iconbtn" title="Settings" onclick="openSettings()">⚙</button><div class="avatar" id="avatar" title="My bookshelves" style="cursor:pointer" onclick="openProfile(myId)">?</div><button class="iconbtn" style="width:auto;padding:0 14px;font-size:12px" onclick="logout()">Log out</button></div></div>
+
  <section class="page" id="profile"></section>
- <section class="page active" id="dashboard">
-  <div class="welcome"><div><div class="eyebrow">YOUR READING SPACE</div><h1>Welcome back<span id="welcomeName"></span>.</h1><p class="subtitle">A little more magic in every chapter.</p></div><button class="primary" onclick="openModal()">＋ Create challenge</button></div>
-  <section class="year-card">
-   <div class="year-head"><div><div class="eyebrow">YOUR READING YEAR</div><h2 id="yearTitle">2026</h2></div><div class="year-controls"><button class="year-arrow" onclick="changeYear(-1)" aria-label="Previous year">‹</button><button class="year-arrow" onclick="changeYear(1)" aria-label="Next year">›</button></div></div>
-   <div class="year-scroll" id="yearCalendar" aria-label="Yearly reading activity calendar"></div>
-   <div class="year-legend"><span>Less</span><i class="lv0"></i><i class="lv1"></i><i class="lv2"></i><i class="lv3"></i><i class="lv4"></i><span>More</span></div>
-  </section>
-  <div class="sectionhead"><h2>Active challenges</h2><button class="link" onclick="showPage('challenges')">VIEW ALL →</button></div>
-  <div class="cards" id="dashboardCards"></div>
-  <div class="activity-links">
-   <button class="activity-link" onclick="showPage('tree')"><span>♧</span><b>Christmas Tree</b><small>Decorate together</small><i>↗</i></button>
-   <button class="activity-link" onclick="showPage('bingo')"><span>▦</span><b>Seasonal Bingo</b><small>Your winter reading goals</small><i>↗</i></button>
-   <button class="activity-link" onclick="showPage('progress')"><span>◷</span><b>Statistics</b><small>See how far you have come</small><i>↗</i></button>
-  </div>
-  <div id="streakCard" class="streak-mini-host"></div><div id="advBanner"></div>
- </section>
+ <section class="page active" id="dashboard"><div class="hero"><div><h1>Make every day count.</h1><p class="subtitle">Your challenges, your progress, your little victories.</p></div><button class="primary" onclick="openModal()">＋ Create challenge</button></div>
+ <div id="streakCard"></div>
+ <div id="advBanner"></div>
+ <div class="stats"><div class="stat"><div class="stat-label">Active challenges</div><div class="stat-value" id="activeCount">0</div><div class="stat-note">Things you are working on</div></div><div class="stat"><div class="stat-label">Your days completed</div><div class="stat-value" id="doneCount">0</div><div class="stat-note" id="fDone">Every little win counts</div></div><div class="stat"><div class="stat-label">Your reading time</div><div class="stat-value" id="focusTime">0m</div><div class="stat-note" id="fTime">Across all challenges</div></div></div>
+ <div class="sectionhead"><h2>Active challenges</h2><button class="link" onclick="showPage('challenges')">VIEW ALL →</button></div><div class="cards" id="dashboardCards"></div></section>
+
  <section class="page" id="challenges"><div class="hero"><div><div class="eyebrow">Your little projects</div><h1>Challenges</h1><p class="subtitle">Shared adventures and personal goals, all in one place.</p></div><button class="primary" onclick="openModal()">＋ New challenge</button></div><div class="cards" id="allCards"></div></section>
 
  <section class="page" id="progress"><div class="hero"><div><div class="eyebrow">Look how far you have come</div><h1>Progress</h1><p class="subtitle">Small steps add up to something wonderful.</p></div></div><div class="stats"><div class="stat"><div class="stat-label">Your completed days</div><div class="stat-value" id="pDone">0</div></div><div class="stat"><div class="stat-label">Your reading minutes</div><div class="stat-value" id="pMinutes">0</div></div><div class="stat"><div class="stat-label">Challenges created</div><div class="stat-value" id="pChallenges">0</div></div></div><div class="cards" id="pPeople"></div></section>
@@ -503,9 +408,6 @@ async function load(){
  await loadStreak();await loadTree();await loadSpines();await loadBooks();await loadLayouts();await loadRewards();await checkAch();refresh()}
 
 /* ---- Navigation & modals ---- */
-function toggleProfileMenu(){const m=$('profileMenu');if(m)m.classList.toggle('open')}
-function closeProfileMenu(){const m=$('profileMenu');if(m)m.classList.remove('open')}
-document.addEventListener('click',e=>{if(!e.target.closest('.side-profile')&&!e.target.closest('#profileMenu'))closeProfileMenu()});
 function showPage(id){document.body.classList.remove('rbbg');document.querySelectorAll('.page').forEach(x=>x.classList.remove('active'));$(id).classList.add('active');document.querySelectorAll('.nav').forEach(x=>x.classList.toggle('active',x.dataset.page===id));render()}
 document.querySelectorAll('.nav').forEach(x=>x.onclick=()=>x.dataset.advent?openAdvent():showPage(x.dataset.page));
 function openModal(){startWizard();$('backdrop').classList.add('open')}function closeModal(){$('backdrop').classList.remove('open')}
@@ -556,7 +458,7 @@ function render(){const act=data.filter(c=>!c.finished),arch=data.filter(c=>c.fi
  $('activeCount').textContent=act.length;$('doneCount').textContent=my.d;$('focusTime').textContent=fm(my.m);
  $('fDone').textContent=os?other.name+': '+os.d:'Every little win counts';$('fTime').textContent=os?other.name+': '+fm(os.m):'Across all challenges';
  $('pDone').textContent=my.d;$('pMinutes').textContent=my.m;$('pChallenges').textContent=data.length;
- renderStreak();renderYearCalendar();$('railStreak').textContent=stInfo(myId).cur+' days';if($('sideProfileName'))$('sideProfileName').textContent=me?.name||'Your profile';if($('welcomeName'))$('welcomeName').textContent=me?.name?' '+me.name:'';renderTree();renderBingo();renderProfile();$('navAdvent').hidden=!advWindow();$('advBanner').innerHTML=advBannerHTML();
+ renderStreak();renderTree();renderBingo();renderProfile();$('navAdvent').hidden=!advWindow();$('advBanner').innerHTML=advBannerHTML();
  $('pPeople').innerHTML=profiles.map(pr=>{const s=statsFor(pr.user_id),k=data.filter(c=>c.people.some(p=>p.user_id===pr.user_id)).length,you=pr.user_id===myId;
   return `<article class="card"><div class="cardtop"><span class="tag ${you?'':'personal'}">${you?'YOU':'FRIEND'}</span></div><h3>${esc(pr.name)}</h3><div class="meta">${k} challenges</div><div class="progressrow" style="margin-top:14px"><span>Days completed</span><b>${s.d}</b></div><div class="progressrow" style="margin-top:6px"><span>Reading time</span><b>${fm(s.m)}</b></div></article>`}).join('');
  $('dashboardCards').innerHTML=act.length?act.slice(0,4).map(card).join(''):empty('Nothing on the list yet.');
@@ -945,27 +847,6 @@ function flameParts(on){
  return `<path d="M50 42C54 52 60 58 58 70H42C40 58 46 52 50 42Z" fill="#b9bec3"/><path d="M10 114C10 88 28 68 50 68C72 68 90 88 90 114Z" fill="#9aa0a6"/><path d="M22 112C22 96 34 84 50 84C66 84 78 96 78 112Z" fill="#aab0b6"/><path d="M33 91q5 5 10 0M57 91q5 5 10 0" fill="none" stroke="#4a4f55" stroke-width="3" stroke-linecap="round"/><path d="M45 102q5-3 10 0" fill="none" stroke="#4a4f55" stroke-width="3" stroke-linecap="round"/><g class="ash"><circle cx="30" cy="62" r="2.4"/><circle cx="68" cy="58" r="2" style="animation-delay:1.4s"/><circle cx="50" cy="52" r="1.8" style="animation-delay:2.6s"/><circle cx="82" cy="70" r="2.2" style="animation-delay:3.4s"/></g><text x="74" y="56" font-size="13" font-weight="700" fill="#7d838a" class="zz">z</text>`}
 const flameSVG=(on,s)=>`<svg class="${on?'fl-happy':'fl-sad'}" viewBox="0 0 100 120" width="${s}" height="${s*1.2}" role="img" aria-label="${on?'Happy flame':'Sleepy pile of ash'}">${flameParts(on)}</svg>`;
 const CHK=(on)=>`<button type="button" class="chk ${on?'on':''}" onclick="streakToggle()" aria-pressed="${on}" aria-label="Read today"><svg viewBox="0 0 24 24" width="22" height="22"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button>`;
-
-let calendarYear = new Date().getFullYear();
-function changeYear(delta){calendarYear=Math.max(2000,Math.min(2100,calendarYear+delta));renderYearCalendar()}
-function renderYearCalendar(){
- const host=$('yearCalendar'),title=$('yearTitle');if(!host||!title)return;
- title.textContent=calendarYear;
- const names=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
- const D=streak[myId]||{},today=iso(new Date());
- host.innerHTML=names.map((name,mi)=>{
-  const first=new Date(calendarYear,mi,1),days=new Date(calendarYear,mi+1,0).getDate(),offset=(first.getDay()+6)%7;
-  let cells='';
-  for(let n=0;n<offset;n++)cells+='<span class="day-cell empty"></span>';
-  for(let day=1;day<=days;day++){
-   const key=calendarYear+'-'+String(mi+1).padStart(2,'0')+'-'+String(day).padStart(2,'0'),v=D[key],pages=v?Number(v.p)||0:0;
-   const level=!v?0:pages<=5?1:pages<=20?2:pages<=40?3:4;
-   cells+=`<span class="day-cell ${level?'lv'+level:''} ${key===today?'today':''}" title="${key}${v?' · '+pages+' pages':''}"></span>`;
-  }
-  return `<div class="year-month"><div class="month-name">${name}</div><div class="month-grid">${cells}</div></div>`;
- }).join('');
-}
-
 function renderStreak(){const el=$('streakCard'),pg=$('streakPage');if(!el||!pg)return;
  const set=(e,h)=>{if(e._h!==h){e.innerHTML=h;e._h=h}};
  if(streakErr){const m=`<div class="streak"><div class="stmain"><div class="eyebrow">READING STREAK</div><p>The streak needs a one-time Supabase setup (table <b>reading_days</b>).</p></div></div>`;set(el,m);set(pg,m);return}
@@ -974,7 +855,7 @@ function renderStreak(){const el=$('streakCard'),pg=$('streakPage');if(!el||!pg)
  const msg=i.on?'You read today. The flame is happy!':i.cur?'Read today to keep your flame alive.':'Light your flame with today’s reading.';
  const sum=i.cur?`This streak: <b>${fmH(i.h)}</b> · <b>${fmN(i.p)}</b> pages`:'';
  const today=[e.h?fmH(e.h):'',e.p?e.p+' pages':''].filter(Boolean).join(' · ');
- set(el,`<button type="button" class="streak-pill" onclick="showPage('streak')"><span class="streak-pill-fire">${i.on?'🔥':'♨'}</span><span><b>${pl(i.cur)} ${i.on?'and counting':''}</b><small>${i.on?'You read today':'Your reading streak'}</small></span><span class="streak-pill-arrow">↗</span></button>`);
+ set(el,`<div class="streak ${i.on?'on':''}"><div class="stflame">${mascot(i,1.6)}</div><div class="stmain"><div class="eyebrow">READING STREAK</div><h2>${pl(i.cur)}${i.on?' 🔥':''}</h2><p>${msg}</p><div class="stsum">${sum}</div><div class="stcheck">${CHK(i.on)}<span>${i.on?'Read today'+(today?' · '+today:''):'Tap the check when you’ve read today'}</span></div></div><div class="stside">${oi?`<div class="meta">${esc(o.name)}: ${oi.on?'flame lit 🔥':'flame resting'} · ${pl(oi.cur)}</div>`:''}<button type="button" class="link" onclick="showPage('streak')">ADD DETAILS, CALENDAR &amp; STATS →</button></div></div>`);
  const vu=stViewUid(),mine=vu===myId,vi=mine?i:stInfo(vu),vpf=profiles.find(p=>p.user_id===vu),vn=vpf?vpf.name:'',ve=vi.D[vi.t]||{h:0,p:0};
  const vmsg=mine?msg:(vi.on?esc(vn)+' read today. The flame is happy!':esc(vn)+'’s flame is resting.');
  const sw=o?`<div class="tabs"><button type="button" class="tb ${mine?'on':''}" onclick="stShow('${myId}')">Me</button><button type="button" class="tb ${mine?'':'on'}" onclick="stShow('${o.user_id}')">${esc(o.name)}</button></div>`:'';
